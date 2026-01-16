@@ -1,0 +1,24 @@
+<svg width="400" height="480" xmlns="http://www.w3.org/2000/svg">
+<style>
+  .pie-label { font-size: 14px; font-weight: bold; text-anchor: middle; }
+  .title { font-size: 18px; font-weight: bold; text-anchor: middle; }
+</style>
+<text x="200.0" y="25" class="title">User Activity Distribution</text>
+<text x="200.0" y="45" class="pie-label" style="font-size: 12px">(What people do on the site)</text>
+<path d="M 200.0 200.0 L 200.0 50.0 A 150 150 0 0 1 215.49860660787306 349.19716214866287 Z" fill="#FF6B6B" stroke="white" stroke-width="2"/>
+<text x="297.36945144954734" y="194.95619940776342" class="pie-label" fill="white">48.4%</text>
+<path d="M 200.0 200.0 L 215.49860660787306 349.19716214866287 A 150 150 0 0 1 51.14432594610162 181.50707427258834 Z" fill="#4ECDC4" stroke="white" stroke-width="2"/>
+<text x="130.36798357329843" y="268.24684819353615" class="pie-label" fill="white">28.6%</text>
+<path d="M 200.0 200.0 L 51.14432594610162 181.50707427258834 A 150 150 0 0 1 130.91623269637032 66.85559307602159 Z" fill="#45B7D1" stroke="white" stroke-width="2"/>
+<text x="119.96644056035821" y="144.3144600149974" class="pie-label" fill="white">15.4%</text>
+<path d="M 200.0 200.0 L 130.91623269637032 66.85559307602159 A 150 150 0 0 1 200.0000000000001 50.0 Z" fill="#FFA07A" stroke="white" stroke-width="2"/>
+<text x="176.88914528632844" y="105.27862757326852" class="pie-label" fill="white">7.6%</text>
+<rect x="20" y="410" width="15" height="15" fill="#FF6B6B"/>
+<text x="40" y="422" style="font-size: 12px">view</text>
+<rect x="20" y="430" width="15" height="15" fill="#4ECDC4"/>
+<text x="40" y="442" style="font-size: 12px">cart</text>
+<rect x="20" y="450" width="15" height="15" fill="#45B7D1"/>
+<text x="40" y="462" style="font-size: 12px">remove_from_cart</text>
+<rect x="20" y="470" width="15" height="15" fill="#FFA07A"/>
+<text x="40" y="482" style="font-size: 12px">purchase</text>
+</svg>

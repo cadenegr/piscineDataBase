@@ -1,0 +1,35 @@
+Manual PostgreSQL Commands
+1. Check if PostgreSQL is running
+    pg_isready -h localhost
+
+2. Create or reset the database user
+    sudo -u postgres psql -c "CREATE USER cadenegr WITH PASSWORD 'mysecretpassword';"
+- sudo -u postgres = Run as postgres superuser (needed for user creation)
+- psql -c "..." = Execute SQL command directly
+- CREATE USER cadenegr WITH PASSWORD '...' = Create login user with password
+
+* If user already exists (causes error), alter the password instead:
+    sudo -u postgres psql -c "ALTER USER cadenegr WITH PASSWORD 'mysecretpassword';"
+
+3. Create the database
+    sudo -u postgres createdb -O cadenegr piscineds
+- createdb = PostgreSQL command to create database
+- -O cadenegr = Set cadenegr as the owner
+- piscineds = Database name
+
+4. Grant all privileges
+    sudo -u postgres psql -c "GRANT ALL PRIVILEGES ON DATABASE piscineds TO cadenegr;"
+Gives the user full permissions on the database (CREATE, INSERT, SELECT, DELETE, etc.)
+
+5. Test the connection
+    PGPASSWORD='mysecretpassword' psql -U cadenegr -d piscineds -h localhost -c "\q"
+- PGPASSWORD='...' = Provide password without prompting
+- -U cadenegr = Connect as user cadenegr
+- -d piscineds = Connect to database piscineds
+- -h localhost = Connect to localhost
+- -c "\q" = Execute quit command (just tests connection)
+
+6. Connect interactively (what evaluator will use)
+    psql -U cadenegr -d piscineds -h localhost -W
+    # Then enter password: mysecretpassword
+- -W = Prompt for password interactively
